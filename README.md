@@ -96,6 +96,8 @@ dsh-go 手机 App 的原生界面（v1.3 实测）。用的是 `composer.strip` 
 
 本插件是 **dsh-go 原生插件**，不是 Cordis bundle。目录在 `$DSH_HOME/dsh-go/plugins/`，用 `dsh plugin --profile web add` 装。
 
+> **1.1.5 起插件昵称改为 `dsh-modeL-pulse`**（App 里显示的名字）。包名（`name` 字段）必须保持全小写 `dsh-model-pulse`——桥接层的包名校验只接受小写，改了插件就挂不上原生界面。详见 [CHANGELOG](CHANGELOG.md)。
+
 ## 安装
 
 ```sh
