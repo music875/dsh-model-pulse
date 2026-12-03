@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-pulse",
-  "version": "1.1.5",
+  "version": "1.2.1",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -42,26 +42,23 @@
       ]
     }
   },
-  "description": "通用模型状态条 for dsh-go：峰谷/拥堵/积分/余额，适配 WorkBuddy 及 8 家官方 API",
+  "description": "官方 API 模型状态条 for dsh-go：只显示能用官方 API key 调用的渠道（12 家），不含中转站",
   "keywords": [
     "dsh",
     "dsh-plugin",
     "dsh-go",
     "deepseek-harness",
-    "workbuddy",
-    "credits",
     "balance",
     "quota",
-    "peak",
-    "busy",
-    "model-status"
+    "official-api",
+    "balance",
+    "quota"
   ],
   "license": "MIT",
   "files": [
     "lib",
     "cordis.patch.yml",
-    "README.md",
-    "CHANGELOG.md"
+    "README.md"
   ],
   "repository": {
     "type": "git",
